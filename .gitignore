@@ -1,0 +1,16 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs & generated outputs
+*.log
+IntroCut_Output/
+*_Modified*/
+*.partial.mkv
